@@ -115,4 +115,3 @@ On Fear days, keep position size ≤ 50% of normal. On Greed days, lean towards 
 - Leverage data was not directly available in the dataset
 - Sentiment was simplified from 4 categories to 2 (Fear/Greed)
 - Some trade dates fell outside the sentiment dataset date range and were excluded
-- The predictive model is a simple proof-of-concept, not production-ready
